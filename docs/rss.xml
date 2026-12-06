@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>EV Drive Guide</title>
+  <link>https://thedesistupid-oss.github.io/ev-drive-guide/</link>
+  <description>Clear EV comparisons, home charging cost breakdowns, and buying guides for US &amp; UK drivers.</description>
+  <item>
+    <title>How Much Does It Cost to Charge an EV at Home? (US &amp; UK Guide)</title>
+    <link>https://thedesistupid-oss.github.io/ev-drive-guide/posts/home-ev-charging-cost-guide.html</link>
+    <description>Simple math to calculate your monthly home EV charging bill in the US and UK compared to gas or petrol.</description>
+    <pubDate>2026-12-06</pubDate>
+  </item>
+  <item>
+    <title>How to Choose a Level 2 Home EV Charger in 2026</title>
+    <link>https://thedesistupid-oss.github.io/ev-drive-guide/posts/best-level-2-home-ev-chargers.html</link>
+    <description>Amperage, plug types (J1772 vs NACS / Type 2), cable length, and smart features explained before you buy a home EV charger.</description>
+    <pubDate>2026-12-05</pubDate>
+  </item>
+</channel>
+</rss>

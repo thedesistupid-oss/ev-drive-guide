@@ -1,0 +1,12 @@
+{
+  "site_name": "EV Drive Guide",
+  "tagline": "Practical Electric Vehicle & Charging Guides",
+  "description": "Clear EV comparisons, home charging cost breakdowns, and buying guides for US & UK drivers.",
+  "base_url": "https://thedesistupid-oss.github.io/ev-drive-guide",
+  "language": "en",
+  "author": "Editorial Team",
+  "contact_email": "thedesistupid+ev@gmail.com",
+  "accent_color": "#059669",
+  "posts_per_page": 12,
+  "affiliate_notice": "Disclosure: We may earn a small commission from qualifying purchases (such as EV chargers and accessories) at no extra cost to you."
+}
