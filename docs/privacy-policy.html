@@ -16,9 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="alternate" type="application/rss+xml" title="EV Drive Guide RSS" href="/ev-drive-guide/rss.xml" />
-  <link rel="stylesheet" href="/ev-drive-guide/style.css?v=1796542260" />
+  <link rel="stylesheet" href="/ev-drive-guide/style.css?v=1796542649" />
 </head>
 <body>
+  <div class="read-progress" id="readProgress"></div>
   <div class="top-stripe"></div>
   <header>
     <div class="container nav-inner">
@@ -26,12 +27,15 @@
         <span class="brand-badge">E</span>
         <span>EV Drive Guide</span>
       </a>
-      <nav class="nav-links">
-        <a href="/ev-drive-guide/">Home</a>
-        <a href="/ev-drive-guide/about.html">About</a>
-        <a href="/ev-drive-guide/contact.html">Contact</a>
-        <a href="/ev-drive-guide/affiliate-disclosure.html">Disclosure</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="/ev-drive-guide/">Home</a>
+          <a href="/ev-drive-guide/about.html">About</a>
+          <a href="/ev-drive-guide/contact.html">Contact</a>
+          <a href="/ev-drive-guide/affiliate-disclosure.html">Disclosure</a>
+        </nav>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme">Dark</button>
+      </div>
     </div>
   </header>
   <main class="container">
@@ -43,6 +47,7 @@
 <h2 id="contact">Contact</h2>
 <p>If you have questions about this policy, visit our <a href="/ev-drive-guide/contact.html">Contact page</a>.</p></article></div>
   </main>
+  <button class="top-btn" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
   <footer>
     <div class="top-stripe"></div>
     <div class="container footer-inner-wrap">
@@ -70,5 +75,6 @@
       </div>
     </div>
   </footer>
+  <script src="/ev-drive-guide/app.js?v=1796542649"></script>
 </body>
 </html>

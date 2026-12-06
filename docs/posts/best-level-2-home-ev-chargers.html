@@ -16,9 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="alternate" type="application/rss+xml" title="EV Drive Guide RSS" href="/ev-drive-guide/rss.xml" />
-  <link rel="stylesheet" href="/ev-drive-guide/style.css?v=1796542260" />
+  <link rel="stylesheet" href="/ev-drive-guide/style.css?v=1796542649" />
 </head>
 <body>
+  <div class="read-progress" id="readProgress"></div>
   <div class="top-stripe"></div>
   <header>
     <div class="container nav-inner">
@@ -26,18 +27,24 @@
         <span class="brand-badge">E</span>
         <span>EV Drive Guide</span>
       </a>
-      <nav class="nav-links">
-        <a href="/ev-drive-guide/">Home</a>
-        <a href="/ev-drive-guide/about.html">About</a>
-        <a href="/ev-drive-guide/contact.html">Contact</a>
-        <a href="/ev-drive-guide/affiliate-disclosure.html">Disclosure</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="/ev-drive-guide/">Home</a>
+          <a href="/ev-drive-guide/about.html">About</a>
+          <a href="/ev-drive-guide/contact.html">Contact</a>
+          <a href="/ev-drive-guide/affiliate-disclosure.html">Disclosure</a>
+        </nav>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme">Dark</button>
+      </div>
     </div>
   </header>
   <main class="container">
     <div class="article-wrap">
   <article class="article-card">
-    <div class="breadcrumb"><a href="/ev-drive-guide/">Home</a> &rsaquo; Home Chargers</div>
+    <div class="article-top-bar">
+      <div class="breadcrumb"><a href="/ev-drive-guide/">Home</a> &rsaquo; Home Chargers</div>
+      <button class="share-btn" id="shareLinkBtn" type="button">Copy Link</button>
+    </div>
     <span class="badge badge-1">Home Chargers</span>
     <h1>How to Choose a Level 2 Home EV Charger in 2026</h1>
     <div class="meta">Updated 2026-12-05 &bull; 1 min read &bull; Volt Desk</div>
@@ -49,6 +56,7 @@
   <text x="84" y="111" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0b0f19">HOME CHARGERS</text>
 </svg></div>
     <div class="disclosure">Note: Some links to chargers or accessories are affiliate links. We may earn a small commission at no extra cost to you.</div>
+    <nav class="toc-box"><strong>In This Guide</strong><ul><li><a href="#5-key-specs-to-check-before-buying">5 Key Specs to Check Before Buying</a></li><li><a href="#bottom-line">Bottom Line</a></li></ul></nav>
     <p>A standard wall outlet (Level 1) adds only <strong>3 to 5 miles of range per hour</strong>, which is too slow for most daily commuters. Installing a <strong>Level 2 home charger</strong> delivers <strong>25 to 40+ miles of range per hour</strong>, letting you wake up to a full battery every morning.</p>
 <h2 id="5-key-specs-to-check-before-buying">5 Key Specs to Check Before Buying</h2>
 <h3 id="1-amperage-32a-40a-or-48a">1. Amperage (32A, 40A, or 48A)</h3>
@@ -100,6 +108,7 @@
 </article></div>
 </section>
   </main>
+  <button class="top-btn" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
   <footer>
     <div class="top-stripe"></div>
     <div class="container footer-inner-wrap">
@@ -127,5 +136,6 @@
       </div>
     </div>
   </footer>
+  <script src="/ev-drive-guide/app.js?v=1796542649"></script>
 </body>
 </html>
