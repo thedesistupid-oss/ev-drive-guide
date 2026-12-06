@@ -1,12 +1,16 @@
 {
   "site_name": "EV Drive Guide",
-  "tagline": "Practical Electric Vehicle & Charging Guides",
-  "description": "Clear EV comparisons, home charging cost breakdowns, and buying guides for US & UK drivers.",
+  "tagline": "Plain-English Electric Vehicle & Charging Guides",
+  "description": "Real charging cost math, home wallbox comparisons, and practical ownership advice without dealership hype.",
+  "hero_badge": "EV Ownership & Charging",
+  "trust_items": ["Real Cost Math", "Charger Breakdowns", "Zero Hype"],
+  "footer_note": "Practical guides for everyday EV drivers.",
   "base_url": "https://thedesistupid-oss.github.io/ev-drive-guide",
   "language": "en",
-  "author": "Editorial Team",
+  "author": "Volt Desk",
+  "author_bio": "Breaking down EV range, home charging setups, and real running costs in plain language.",
   "contact_email": "thedesistupid+ev@gmail.com",
   "accent_color": "#059669",
   "posts_per_page": 12,
-  "affiliate_notice": "Disclosure: We may earn a small commission from qualifying purchases (such as EV chargers and accessories) at no extra cost to you."
+  "affiliate_notice": "Note: Some links to chargers or accessories are affiliate links. We may earn a small commission at no extra cost to you."
 }

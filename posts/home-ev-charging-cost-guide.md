@@ -1,8 +1,8 @@
 ---
-title: How Much Does It Cost to Charge an EV at Home? (US & UK Guide)
+title: How Much Does It Actually Cost to Charge an EV at Home?
 date: 2026-12-06
 category: Charging Costs
-description: Simple math to calculate your monthly home EV charging bill in the US and UK compared to gas or petrol.
+description: Simple math to calculate your monthly home EV charging bill compared to gas or petrol.
 ---
 
 One of the biggest reasons drivers switch to an electric vehicle is lower fuel cost. Unlike gas or petrol prices, home electricity rates are predictable—especially if you charge overnight on an off-peak tariff.
